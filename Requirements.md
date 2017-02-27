@@ -1,4 +1,4 @@
-## Authenticated Users:
+##Unauthenticated Users:
 
 **View products (catalog)**
 - Refine listing by category
@@ -24,3 +24,16 @@
 - Specify shipping address and email address
 - Receive confirmation email
 - Receive notification emails upon order shipping, then order delivery
+
+##Authenticated Users:
+
+**Logout**
+
+**Account Management**
+- View past order list
+- View order detail
+ - Current order status
+ - Items with quantity and subtotal
+ - Link to the original product detail page
+ - Date/time order was created
+
