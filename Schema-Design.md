@@ -33,6 +33,6 @@
 * Status (pending, shipped, fulfilled, processing, cancelled)
 
 #ASSOCIATIONS
-User has many orders
-User belongs to many orders
-Order has many products
+* User has many orders
+* User belongs to many orders
+* Order has many products
