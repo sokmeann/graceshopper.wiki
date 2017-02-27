@@ -37,3 +37,6 @@
  - Link to the original product detail page
  - Date/time order was created
 
+**Product Reviews**
+- Leave a review (with text and a 5-star rating) for a product
+
