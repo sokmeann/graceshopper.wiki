@@ -80,3 +80,8 @@
 - All reviews must belong to a user
 - All reviews must be at least X characters
 
+##Production Application:
+1. Make sure every member of the team codes out at least five automated tests.
+2. If deploying to Heroku: Follow these instructions to deploy your stackstore to Heroku. This guide can help you setup with postgres. If deploying to Digital Ocean: Follow these instructions to deploy your stackstore to Digital Ocean. Note that Digital Ocean has no long-term free plan—that's OK, we've got coupons which you'll use during senior phase so you won't be paying out-of-pocket. This guide can help you get setup with postgres.
+3. You should set yourselves up with a continuous integration tool such as Codeship or Travis. Utilize Code Climate for automatic feedback on improvements to your code. And though optional, we recommend you configure with Coveralls using node-coveralls to publish how much of your application is covered by your specs. Include badges (e.g. a Code Climate badge) on your Github's README.
+
