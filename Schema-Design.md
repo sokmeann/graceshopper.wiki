@@ -59,6 +59,7 @@
 * User has many orders
 * User belongs to many orders
 * Order has many products
+* Order has many purchased items
 * Review belongs to users
 * Review belongs to products
 * Product has many reviews
