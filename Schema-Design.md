@@ -35,6 +35,10 @@
 * Date Cancelled
 * Date Completed / Fulfilled
 
+
+
+**Need to ensure we can get the correct price from the correct time. These are some options**
+
 #ORDER-PRODUCT
 * Defined join table for orders and products (order has many product through order-product)
 * Automatically includes orderId, productId
