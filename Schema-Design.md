@@ -5,7 +5,8 @@
 * Review (text)
 * Rating
 * Popularity (overall / count add to carts)
-* Price
+* Current Price
+* Price History (json array with date-like string and price key-value pair)
 * Category
 * Tags (Related products)
 * Sale status (on sale, discount, percentage off)
@@ -24,15 +25,24 @@
 * email
 * shipping address
 * Password
-* Admin / Super user
+* Status (guest, registered, admin)
 * (ALL CAN BE NULL until checkout)
 
 #ORDERS MODEL
 * Date created
 * Date Fulfilled
+* Total price (or derive from all products)
 * Status (pending / created, processing, fulfilled / completed, cancelled)
+
+#REVIEWS MODEL
+* Title
+* Description
+* Rating 
 
 #ASSOCIATIONS
 * User has many orders
 * User belongs to many orders
 * Order has many products
+* Review belongs to users
+* Review belongs to products
+* Product has many reviews
