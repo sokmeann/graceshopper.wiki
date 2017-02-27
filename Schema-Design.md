@@ -2,8 +2,6 @@
 
 #PRODUCT MODEL
 * Name
-* Review (text)
-* Rating
 * Popularity (overall / count add to carts)
 * Current Price
 * Price History (json array with date-like string and price key-value pair)
@@ -32,7 +30,21 @@
 * Date created
 * Date Fulfilled
 * Total price (or derive from all products)
-* Status (pending / created, processing, fulfilled / completed, cancelled)
+* Get Status Getter Method: Status (pending / created added to cart, processing, fulfilled / completed, cancelled)
+* Date Processing
+* Date Cancelled
+* Date Completed / Fulfilled
+
+#ORDER-PRODUCT
+* Defined join table for orders and products (order has many product through order-product)
+* Automatically includes orderId, productId
+* Price (based on order status, update price every time 
+* Quantity
+
+#PURCHASED ITEMS
+* Product id
+* Quantity
+* Price at purchase time
 
 #REVIEWS MODEL
 * Title
