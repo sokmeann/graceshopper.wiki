@@ -1,4 +1,10 @@
+You're going to build an online e-commerce platform similar to Amazon.com that supports various types of users: unauthenticated guests, authenticated users, and administrative users.
+
+
 ##Unauthenticated Users:
+
+Similar to Amazon, your site should support browsing its products without having to create an account. All users who visit your site should be able to perform the following activities:
+
 
 **View products (catalog)**
 - Refine listing by category
@@ -27,6 +33,9 @@
 
 ##Authenticated Users:
 
+Once a user has created an account, they can continue to do everything that unauthenticated users can, plus the following activities:
+
+
 **Logout**
 
 **Account Management**
@@ -41,6 +50,8 @@
 - Leave a review (with text and a 5-star rating) for a product
 
 ##Admin Users:
+
+Administrative users are employees of GraceShopper™ and can manage the site, product listing and currently available items. You can choose how you want to make this functionality available. You could choose to have a separate dashboard for admins, or perhaps an admin would visit similar views but with augmented capabilities. For example, perhaps if an admin clicks on a photo, they are prompted to change the photo by uploading a picture.
 
 **Product management**
 - Create and edit products with name, description, price and one or more photos
@@ -59,7 +70,9 @@
 - Delete a user
 - Trigger password reset for a user (next time they successfully log in—with their old password—they are prompted for a new one)
 
-##Data Validations
+##Data Validations:
+
+As you work on your data models, please consider the types of data that you will receive, what you want to make required and how you will propagate those errors to the user.
 
 **Products**
 - Must have title, description, price, and inventory quantity
@@ -81,6 +94,10 @@
 - All reviews must be at least X characters
 
 ##Production Application:
+
+A solid production application isn't just on the web, it is also demonstrably well-built, well-tested, and well-monitored. To this end...
+
+
 1. Make sure every member of the team codes out at least five automated tests.
 2. If deploying to Heroku: Follow these instructions to deploy your stackstore to Heroku. This guide can help you setup with postgres. If deploying to Digital Ocean: Follow these instructions to deploy your stackstore to Digital Ocean. Note that Digital Ocean has no long-term free plan—that's OK, we've got coupons which you'll use during senior phase so you won't be paying out-of-pocket. This guide can help you get setup with postgres.
 3. You should set yourselves up with a continuous integration tool such as Codeship or Travis. Utilize Code Climate for automatic feedback on improvements to your code. And though optional, we recommend you configure with Coveralls using node-coveralls to publish how much of your application is covered by your specs. Include badges (e.g. a Code Climate badge) on your Github's README.
