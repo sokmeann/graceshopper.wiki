@@ -30,7 +30,7 @@
 #ORDERS MODEL
 * Date created
 * Date Fulfilled
-* Status (pending, shipped, fulfilled, processing, cancelled)
+* Status (pending / created, processing, fulfilled / completed, cancelled)
 
 #ASSOCIATIONS
 * User has many orders
