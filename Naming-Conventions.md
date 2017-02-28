@@ -14,7 +14,9 @@ Terry_Index
 
 ## Commits
 
-```type: name```
+```
+type: name
+```
 
 feat: created login popover
 
