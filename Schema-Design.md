@@ -41,8 +41,8 @@
 
 #ORDER-PRODUCT
 * Defined join table for orders and products (order has many product through order-product)
-* Automatically includes orderId, productId
-* Price (based on order status, update price every time 
+* Automatically includes orderId, productId 
+* Final / Sold price (null until order status is processing -- current price for pending orders can use current product price)
 * Quantity
 
 #PURCHASED ITEMS
