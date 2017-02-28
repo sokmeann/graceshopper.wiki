@@ -18,7 +18,7 @@ Terry_Index
 type: name
 ```
 
-feat: created login popover
+feat(scope): description => e.g. 'feat(userRegistration): created smart component'
 
 fix: item name bugs
 
