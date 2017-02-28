@@ -1,6 +1,8 @@
 ## Branch Naming
 
-```name_feature```
+```
+name_feature
+```
 
 Ian_Sidebar
 
