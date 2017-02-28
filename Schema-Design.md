@@ -1,5 +1,3 @@
-# **Schema Design for GraceShopper**
-
 #PRODUCT MODEL
 * Name
 * Popularity (overall / count add to carts)
