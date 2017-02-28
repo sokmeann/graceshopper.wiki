@@ -21,7 +21,8 @@
 * email
 * shipping address
 * Password
-* Status (guest, registered, admin)
+* Status (guest, registered)
+* isAdmin
 * (ALL CAN BE NULL until checkout, except Status)
 
 #ORDERS MODEL
