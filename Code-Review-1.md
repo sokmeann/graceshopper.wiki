@@ -15,10 +15,24 @@
 ## Seed file
 - could use some seed file async, if they do not need to be done sequentially they shouldn't really be strictly sequential, could speed up db seed times
   - not really an issue unless the db is taking a long time to seed
+
 ```
-async func(){
+async function syncDb(){
   await db.sync({force: true})
   const [users, products] = await Promise.all(seedUsers(), seedProducts())
   const [reviews, orders] = await Promise.all(seedReviews(), seedOrders())
   const orderProducts = await seedOrderProducts()
 ```
+
+async says that you can use await and return a promise, write normal synchronous code and whenever you are doing something that would be async you just say await at the beginning
+
+must be using Node 7.7.0 to use await and async
+
+can add to npm package under "engines" to use "node": ">=7.7.0"
+
+could be used in the orders route for adding an product to an order
+
+equal
+eql
+deep.equal
+
